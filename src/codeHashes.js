@@ -1,0 +1,9 @@
+// KOSO access code hashes (SHA-256)
+// codes: KOSO-001, KOSO-002, KOSO-003, KOSO-004, KOSO-005
+export const codeHashes = [
+  "3853545ff9f65f13cee10617cdaf5084433713de5b2d9a6f4a666ddc22445656",
+  "687b2f0069d1993f0cd1594b53f970696dff3f46bbd69feb63811f29df91dee9",
+  "8ecce3a11fa9852d4e0cefe13be7af8fffef815b7c9bd9409c1c21b7ffa145c4",
+  "1f41ba8b03a323b03f42ac2a0ac3f04ac865554d5c54b2c0df0d0a6c2a02efb8",
+  "a91a9efa926714087f53027656659969e31d7cf9267850afaef26d88887a349a"
+];
